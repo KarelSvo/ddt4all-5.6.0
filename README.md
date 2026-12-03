@@ -13,8 +13,6 @@
 * [Accesories](https://s2.dosya.tc/server31/sv2lxz/ecu.zip.html)
 
 
-
-
 ## How to launch the application ?
 
 Unzip the archive on the desktop.
